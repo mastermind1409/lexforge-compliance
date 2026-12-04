@@ -1,7 +1,8 @@
-"""LexForge Streamlit application entry point."""
+"""LexForge Streamlit & FastAPI application entry point."""
 
 from __future__ import annotations
 
+from fastapi import FastAPI
 import streamlit as st
 
 from config.settings import get_settings
@@ -21,11 +22,12 @@ from ui.pages.simulator import render_simulator
 from ui.pages.solutions import render_solutions
 from ui.theme import inject_theme
 
-st.set_page_config(
-    page_title="LexForge — Intelligent Compliance",
-    page_icon="⚖️",
-    layout="wide",
-)
+app = FastAPI()
+
+
+@app.get("/")
+def home():
+    return {"message": "LexForge is running successfully!"}
 
 
 @st.cache_resource
@@ -41,6 +43,11 @@ def _bootstrap():
 
 
 def main() -> None:
+    st.set_page_config(
+        page_title="LexForge — Intelligent Compliance",
+        page_icon="⚖️",
+        layout="wide",
+    )
     settings, db, audit, auth = _bootstrap()
     inject_theme(settings.demo_mode)
 
