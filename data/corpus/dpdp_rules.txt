@@ -1,0 +1,13 @@
+DIGITAL PERSONAL DATA PROTECTION RULES (Notified 2025)
+
+[Rule 3]
+The notice given by the Data Fiduciary to the Data Principal shall be presented and be understandable independently of any other information that has been, is or may be made available by such Data Fiduciary, and shall include an itemised description of the personal data and the specified purpose of processing.
+
+[Rule 6]
+A Data Fiduciary shall protect personal data in its possession or under its control by taking reasonable security safeguards, including securing such personal data through appropriate data security measures such as encryption, obfuscation, masking, or the use of virtual tokens, and maintaining appropriate access controls and logs to detect unauthorised access.
+
+[Rule 8]
+A Data Fiduciary shall erase personal data where the Data Principal does not approach the Data Fiduciary for the performance of the specified purpose or exercise of her rights for the prescribed time period, subject to a minimum retention of access logs as specified.
+
+[Rule 15]
+Transfer of personal data by a Data Fiduciary to any country or territory outside India shall be subject to such restrictions and conditions as the Central Government may, by general or special order, specify in respect of making such personal data available to any foreign State or agency.

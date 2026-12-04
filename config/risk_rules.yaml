@@ -1,0 +1,60 @@
+# LexForge Transparent Risk Scoring Rules
+# Anyone (lawyer, developer, founder) can read and audit how Low / Medium / High is assigned.
+
+rules:
+  - id: R-HIGH-01
+    title: Special-category health data in a single cross-border cloud database
+    level: High
+    condition:
+      data_category: health
+      storage_topology: single_cloud
+      multi_jurisdiction: true
+    reason: >
+      Health data (GDPR Article 9) combined with single-cloud storage across EU/DE and India
+      triggers cross-border transfer duties (GDPR Ch. V) and requires explicit safeguards.
+
+  - id: R-HIGH-02
+    title: Bundled consent for sensitive health data or AI processing
+    level: High
+    condition:
+      consent_mechanism: bundled_terms
+    reason: >
+      Neither GDPR Article 9(2)(a) (explicit consent) nor DPDP Section 6(1) (free, specific,
+      unconditional consent) is satisfied by bundled terms.
+
+  - id: R-MED-01
+    title: Centralised team access without regional RBAC
+    level: Medium
+    condition:
+      access_model: central_team
+    reason: >
+      Broad central-team access increases blast radius under GDPR Article 32 and DPDP Rule 6
+      (access controls and unauthorised-access detection).
+
+  - id: R-MED-02
+    title: Long retention window (> 365 days) for personal/health data
+    level: Medium
+    condition:
+      retention_days_gt: 365
+    reason: >
+      Retention beyond 365 days risks violating GDPR Article 5(1)(e) storage limitation and
+      DPDP Section 8(7) / Rule 8 erasure upon purpose completion.
+
+  - id: R-MED-03
+    title: Standard encryption without customer-managed keys or E2EE
+    level: Medium
+    condition:
+      encryption: standard_tls_at_rest
+    reason: >
+      For sensitive health data, GDPR Article 32 and DPDP Rule 6 favour stronger technical
+      safeguards such as customer-managed keys, masking, or virtual tokens.
+
+  - id: R-MED-04
+    title: Third-party AI or cloud vendors outside primary region
+    level: Medium
+    condition:
+      has_vendors: true
+      storage_topology_not: eu_only
+    reason: >
+      Each external vendor introduces onward-transfer obligations (GDPR Article 44) and
+      processor/fiduciary oversight duties (DPDP Section 8(5)).

@@ -1,0 +1,146 @@
+{
+  "documents": [
+    {
+      "id": "gdpr-2016-679",
+      "jurisdiction": "EU",
+      "title": "General Data Protection Regulation (GDPR)",
+      "version": "Regulation (EU) 2016/679",
+      "official_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "file": "gdpr_2016_679.txt",
+      "sections": [
+        {
+          "section_ref": "Article 5(1)(b)-(f)",
+          "title": "Principles relating to processing of personal data",
+          "effective_date": "2018-05-25",
+          "status": "in_force",
+          "commencement_source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "commencement_note": "GDPR Article 99(2): applies from 25 May 2018."
+        },
+        {
+          "section_ref": "Article 9(1)-(2)",
+          "title": "Processing of special categories of personal data (Health Data)",
+          "effective_date": "2018-05-25",
+          "status": "in_force",
+          "commencement_source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "commencement_note": "GDPR Article 99(2): applies from 25 May 2018."
+        },
+        {
+          "section_ref": "Article 32(1)",
+          "title": "Security of processing",
+          "effective_date": "2018-05-25",
+          "status": "in_force",
+          "commencement_source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "commencement_note": "GDPR Article 99(2): applies from 25 May 2018."
+        },
+        {
+          "section_ref": "Article 44",
+          "title": "General principle for transfers",
+          "effective_date": "2018-05-25",
+          "status": "in_force",
+          "commencement_source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "commencement_note": "GDPR Article 99(2): applies from 25 May 2018."
+        },
+        {
+          "section_ref": "Article 46(1)-(2)",
+          "title": "Transfers subject to appropriate safeguards",
+          "effective_date": "2018-05-25",
+          "status": "in_force",
+          "commencement_source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+          "commencement_note": "GDPR Article 99(2): applies from 25 May 2018."
+        }
+      ]
+    },
+    {
+      "id": "dpdp-act-2023",
+      "jurisdiction": "IN",
+      "title": "Digital Personal Data Protection Act, 2023",
+      "version": "Act No. 22 of 2023",
+      "official_url": "https://www.meity.gov.in/writereaddata/files/Digital%20Personal%20Data%20Protection%20Act%202023.pdf",
+      "file": "dpdp_act_2023.txt",
+      "sections": [
+        {
+          "section_ref": "Section 2",
+          "title": "Definitions (Commencement Phase 1)",
+          "effective_date": "2025-11-13",
+          "status": "in_force",
+          "commencement_source_url": "https://egazette.gov.in/",
+          "commencement_note": "Phased commencement: definitions and Board setup notified first."
+        },
+        {
+          "section_ref": "Section 4(1)",
+          "title": "Grounds for processing personal data",
+          "effective_date": "2027-05-13",
+          "status": "upcoming",
+          "commencement_source_url": "https://egazette.gov.in/",
+          "commencement_note": "Phased commencement: core Data Fiduciary duties take effect 18 months after Rules notification."
+        },
+        {
+          "section_ref": "Section 6(1)",
+          "title": "Consent",
+          "effective_date": "2027-05-13",
+          "status": "upcoming",
+          "commencement_source_url": "https://egazette.gov.in/",
+          "commencement_note": "Phased commencement: operational consent duties commence in Phase 2."
+        },
+        {
+          "section_ref": "Section 8(5)-(7)",
+          "title": "General obligations of Data Fiduciary (Security & Erasure)",
+          "effective_date": "2027-05-13",
+          "status": "upcoming",
+          "commencement_source_url": "https://egazette.gov.in/",
+          "commencement_note": "Phased commencement: security safeguards and erasure duties commence in Phase 2."
+        },
+        {
+          "section_ref": "Section 16(1)",
+          "title": "Processing of personal data outside India",
+          "effective_date": "2027-05-13",
+          "status": "upcoming",
+          "commencement_source_url": "https://egazette.gov.in/",
+          "commencement_note": "Phased commencement: Central Government may restrict transfers to notified countries."
+        }
+      ]
+    },
+    {
+      "id": "dpdp-rules-2025",
+      "jurisdiction": "IN",
+      "title": "Digital Personal Data Protection Rules",
+      "version": "DPDP Rules (Notified 2025)",
+      "official_url": "https://www.meity.gov.in/",
+      "file": "dpdp_rules.txt",
+      "sections": [
+        {
+          "section_ref": "Rule 3",
+          "title": "Notice given by Data Fiduciary to Data Principal",
+          "effective_date": "2027-05-13",
+          "status": "upcoming",
+          "commencement_source_url": "https://egazette.gov.in/",
+          "commencement_note": "Phased commencement with core Data Fiduciary obligations."
+        },
+        {
+          "section_ref": "Rule 6",
+          "title": "Reasonable security safeguards",
+          "effective_date": "2027-05-13",
+          "status": "upcoming",
+          "commencement_source_url": "https://egazette.gov.in/",
+          "commencement_note": "Phased commencement with core Data Fiduciary obligations."
+        },
+        {
+          "section_ref": "Rule 8",
+          "title": "Time period for specified purpose and erasure",
+          "effective_date": "2027-05-13",
+          "status": "upcoming",
+          "commencement_source_url": "https://egazette.gov.in/",
+          "commencement_note": "Phased commencement with core Data Fiduciary obligations."
+        },
+        {
+          "section_ref": "Rule 15",
+          "title": "Transfer of personal data outside India",
+          "effective_date": null,
+          "status": "proposed",
+          "commencement_source_url": "https://www.meity.gov.in/",
+          "commencement_note": "Subject to specific Central Government committee/notification conditions."
+        }
+      ]
+    }
+  ]
+}
